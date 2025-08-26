@@ -1,0 +1,27 @@
+{
+  "name": "registration-form",
+  "version": "1.0.0",
+  "description": "A registration form with SQLite database",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "express": "^4.21.2",
+    "path": "^0.12.7",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "registration",
+    "form",
+    "sqlite",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT"
+}
